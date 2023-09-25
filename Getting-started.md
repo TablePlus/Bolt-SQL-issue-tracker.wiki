@@ -17,3 +17,5 @@
 - Command + Shift + P: Open command Palette and insert >
 
 ### Features
+
+- [Roadmap](https://boltsql.com/roadmap)
