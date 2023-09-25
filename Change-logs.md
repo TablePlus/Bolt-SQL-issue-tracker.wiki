@@ -1,3 +1,8 @@
+### Version 0.2.6 Build (26)
+#### 25 Sep 2023
+
+- Bug fixes.
+
 ### Version 0.2.5 Build (25)
  - Initial release.
 
