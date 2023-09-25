@@ -22,4 +22,8 @@
 
 - [Roadmap](https://boltsql.com/roadmap)
 
-Still have a question? email us nick@tableplus.com
+### Others
+
+- Download: [Bolt SQL](http://boltsql.com/download)
+- Issue trackers/feature suggestion: [submit a request](https://github.com/TablePlus/Bolt-SQL-issue-tracker/issues)
+- Still have a question? email us nick@tableplus.com
