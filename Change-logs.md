@@ -1,1 +1,2 @@
-Welcome to the Bolt-SQL-issue-tracker wiki!
+### Version 0.2.5 Build (25)
+ - Initial release.
