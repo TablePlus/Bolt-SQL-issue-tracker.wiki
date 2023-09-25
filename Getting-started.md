@@ -1,3 +1,5 @@
+## Welcome Bolt SQL early access!
+
 ### Create files and folders.
 
 <img width="622" alt="Create files and folders" src="https://github.com/TablePlus/Bolt-SQL-issue-tracker/assets/3654622/5b53c108-6414-42c5-b568-192384c3d666">
