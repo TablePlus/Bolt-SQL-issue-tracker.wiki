@@ -21,3 +21,5 @@
 ### Features
 
 - [Roadmap](https://boltsql.com/roadmap)
+
+Still have a question? email us nick@tableplus.com
