@@ -1,3 +1,8 @@
+### Version 0.2.7 Build (27)
+#### 26 Sep 2023
+
+- Added SSL Mode on MySQL and PostgreSQL connector.
+
 ### Version 0.2.6 Build (26)
 #### 25 Sep 2023
 
