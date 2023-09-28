@@ -1,3 +1,14 @@
+### Version 0.2.9 Build (29)
+#### 29 Sep 2023
+
+- Many bug fixes.
+
+### Version 0.2.8 Build (28)
+#### 28 Sep 2023
+
+- Added Oracle driver.
+- Many bug fixes.
+
 ### Version 0.2.7 Build (27)
 #### 26 Sep 2023
 
