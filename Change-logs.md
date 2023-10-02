@@ -1,3 +1,16 @@
+### Version 0.3.1 Build (31)
+#### 2 Oct 2023
+
+- Split view horizontal/vertical.
+- Bug fixes.
+
+
+### Version 0.3.0 Build (30)
+#### 30 Sep 2023
+
+- Support import SQL Files.
+- Bug fixes.
+
 ### Version 0.2.9 Build (29)
 #### 29 Sep 2023
 
