@@ -1,3 +1,8 @@
+### Version 0.3.6 Build (36)
+#### 9 Oct 2023
+
+- Added charts.
+
 ### Version 0.3.1 Build (31)
 #### 2 Oct 2023
 
