@@ -1,3 +1,8 @@
+### Version 0.3.7 Build (37)
+#### 11 Oct 2023
+
+- Bug fixes and improvements.
+
 ### Version 0.3.6 Build (36)
 #### 9 Oct 2023
 
