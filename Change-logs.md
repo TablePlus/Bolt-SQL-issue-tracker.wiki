@@ -1,7 +1,13 @@
 ### [Roadmap](https://boltsql.com/roadmap)
 
-### Version 0.3.8 Build (37)
-#### 11 Oct 2023
+### Version 0.3.8 Build (38)
+#### 14 Oct 2023
+
+- Bug fixes and improvements.
+- [Redshift] Added Redshift driver.
+
+### Version 0.3.8 Build (38)
+#### 13 Oct 2023
 
 - Bug fixes and improvements.
 - Double click on items to show data.
