@@ -4,6 +4,7 @@
 #### 11 Oct 2023
 
 - Bug fixes and improvements.
+- Double click on items to show data.
 
 ### Version 0.3.7 Build (37)
 #### 11 Oct 2023
