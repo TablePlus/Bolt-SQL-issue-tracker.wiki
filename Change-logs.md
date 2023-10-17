@@ -1,5 +1,15 @@
 ### [Roadmap](https://boltsql.com/roadmap)
 
+### Version 0.4.3 Build (43)
+#### 17 Oct 2023
+
+- Added SQL Beautify function.
+
+### Version 0.4.2 Build (42)
+#### 16 Oct 2023
+
+- Added new tab buttons.
+
 ### Version 0.4.1 Build (41)
 #### 15 Oct 2023
 
