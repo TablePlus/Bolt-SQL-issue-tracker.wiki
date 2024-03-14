@@ -5,7 +5,7 @@
 #### 14 Mar 2024
 
 - View/edit function.
-- Bug fixes and ỉmprovement.
+- Bug fixes and improvements.
 
 ### Version 0.9.0 Build (83)
 #### 12 Mar 2024
