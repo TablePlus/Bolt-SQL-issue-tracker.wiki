@@ -1,5 +1,10 @@
 ### [Roadmap](https://boltsql.com/roadmap)
 
+### Version 0.9.12 Build (102)
+#### 12 Mar 2024
+
+- Feature: alter table structure.
+- Feature: add new table.
 
 ### Version 0.9.1 Build (83)
 #### 14 Mar 2024
