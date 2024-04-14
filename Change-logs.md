@@ -1,5 +1,10 @@
 ### [Roadmap](https://boltsql.com/roadmap)
 
+### Version 0.9.13 Build (102)
+#### 14 Mar 2024
+
+- Ping database and auto reconnect.
+
 ### Version 0.9.12 Build (102)
 #### 12 Mar 2024
 
