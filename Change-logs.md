@@ -1,6 +1,12 @@
 ### [Roadmap](https://boltsql.com/roadmap)
 
-### Version 0.9.13 Build (102)
+### Version 0.9.14 Build (104)
+#### 16 Mar 2024
+
+- Improved auto completion
+- Added search bar for items.
+
+### Version 0.9.13 Build (103)
 #### 14 Mar 2024
 
 - Ping database and auto reconnect.
