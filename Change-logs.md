@@ -1,5 +1,15 @@
 ### [Roadmap](https://boltsql.com/roadmap)
 
+### Version 0.9.16 Build (106)
+#### 16 Mar 2024
+
+- Improved auto completion
+
+### Version 0.9.15 Build (105)
+#### 16 Mar 2024
+
+- Improved auto completion
+
 ### Version 0.9.14 Build (104)
 #### 16 Mar 2024
 
