@@ -1,5 +1,10 @@
 ### [Roadmap](https://boltsql.com/roadmap)
 
+### Version 0.9.21 Build (111)
+#### 23 April 2024
+
+- x10 performance.
+
 ### Version 0.9.16 Build (106)
 #### 16 Mar 2024
 
