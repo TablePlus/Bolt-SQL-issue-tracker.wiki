@@ -1,5 +1,11 @@
 ### [Roadmap](https://boltsql.com/roadmap)
 
+### Version 0.9.22 Build (112)
+#### 24 April 2024
+
+- Bring back search field.
+- Fixed bug app layout.
+
 ### Version 0.9.21 Build (111)
 #### 23 April 2024
 
