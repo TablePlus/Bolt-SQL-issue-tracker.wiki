@@ -4,7 +4,7 @@
 #### 26 May 2024
 
 - Added 3 new themes.
-- Fixed some issue realtime-collab.
+- Fixed some issues on realtime-collab editor.
 
 ### Version 0.9.22 Build (112)
 #### 24 April 2024
