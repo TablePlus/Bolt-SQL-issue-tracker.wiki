@@ -1,5 +1,11 @@
 ### [Roadmap](https://boltsql.com/roadmap)
 
+### Version 0.9.22 Build (123)
+#### 26 May 2024
+
+- Added 3 new themes.
+- Fixed some issue realtime-collab.
+
 ### Version 0.9.22 Build (112)
 #### 24 April 2024
 
