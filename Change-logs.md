@@ -4,6 +4,7 @@
 #### 27 May 2024
 
 - Bug fixes and improvements.
+- Command pallets cross workspaces.
 
 ### Version 1.0.8 Build (123)
 #### 26 May 2024
