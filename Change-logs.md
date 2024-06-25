@@ -1,5 +1,11 @@
 ### [Roadmap](https://boltsql.com/roadmap)
 
+### Version 1.1.7 Build (132)
+#### 24 June 2024
+
+- Updated layout
+- Bug fixes and improvements.
+
 ### Version 1.0.9 Build (124)
 #### 27 May 2024
 
